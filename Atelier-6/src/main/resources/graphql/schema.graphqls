@@ -1,0 +1,43 @@
+type Permission {
+    id: ID!
+    code: String!
+    description: String
+}
+
+type Profile {
+    id: ID!
+    name: String!
+    description: String
+    permissions: [Permission!]
+}
+
+type User {
+    id: ID!
+    username: String!
+    email: String!
+    enabled: Boolean!
+    createdAt: String
+    profiles: [Profile!]
+}
+
+input UserInput {
+    username: String
+    email: String
+    password: String
+    enabled: Boolean
+    profileIds: [ID!]
+}
+
+type Query {
+    users: [User!]!
+    userById(id: ID!): User
+    userByUsername(username: String!): User
+}
+
+type Mutation {
+    createUser(input: UserInput!): User!
+    updateUser(id: ID!, input: UserInput!): User!
+    assignProfileToUser(userId: ID!, profileId: ID!): User!
+    removeProfileFromUser(userId: ID!, profileId: ID!): User!
+    deleteUser(id: ID!): Boolean!
+}

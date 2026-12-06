@@ -1,0 +1,32 @@
+### IntelliJ IDEA ###
+**/.idea/
+**/*.iws
+**/*.iml
+**/*.ipr
+**/out/
+
+### VS Code ###
+**/.vscode/
+
+### Backend (Maven / Spring Boot) ###
+**/target/
+!**/.mvn/wrapper/
+**/.mvn/wrapper/maven-wrapper.jar
+Atelier-6/HELP.md
+
+### Frontend (Node / Vite) ###
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/*.local
+
+### Logs & OS ###
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+### Fichiers locaux hors code (ne pas pousser) ###
+/capture/
+/*.pdf
+/*.md
